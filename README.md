@@ -8,7 +8,7 @@ Find where GitHub Actions spends CI minutes and verify ways to reduce them.
 
 Cirujano ranks workflows by billable minutes and measures supported changes before proposing them for review. It can also run jobs on Nebius runners that start when work queues and stop when idle.
 
-<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="360" /></a>
+<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="100%" /></a>
 
 ## Get started
 
