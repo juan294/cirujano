@@ -5,6 +5,7 @@ Find where GitHub Actions spends CI minutes and verify ways to reduce them.
 [![CI](https://github.com/juan294/cirujano/actions/workflows/ci.yml/badge.svg?branch=develop&event=push)](https://github.com/juan294/cirujano/actions/workflows/ci.yml)
 [![GitHub release](https://img.shields.io/github/v/release/juan294/cirujano)](https://github.com/juan294/cirujano/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![CodeQL](https://github.com/juan294/cirujano/actions/workflows/codeql.yml/badge.svg?branch=develop&event=schedule)](https://github.com/juan294/cirujano/actions/workflows/codeql.yml)
 
 Cirujano ranks workflows by billable minutes and measures supported changes before proposing them for review. It can also run jobs on Nebius runners that start when work queues and stop when idle.
 
