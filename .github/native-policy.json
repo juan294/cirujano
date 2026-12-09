@@ -72,8 +72,8 @@
       "kind": "publication",
       "workflowId": 357063236,
       "path": ".github/workflows/sutura.yml",
-      "blobSha": "0f6963fb8085f6538513b7e8fd245ee251d42a04",
-      "actionSha": "c953b4b947c7c3c7fffbbedbcd6d0f55daf16bf9"
+      "blobSha": "94fc468d9a2262466b26bb2537693d49b275674d",
+      "actionSha": "1622be09c1a8f91d6a6d525997115fa3affcbcdb"
     }
   ]
 }
