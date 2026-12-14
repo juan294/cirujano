@@ -44,8 +44,6 @@ This project follows Research-Plan-Implement (RPI).
 3. /rpi-implement -- Execute one phase at a time with review gates
 4. /rpi-validate -- Verify implementation against the plan
 
-Each phase is its own conversation. STOP after each phase.
-Use /clear between tasks, /compact when context is heavy.
 Native `/plan` is a Claude mode, not the RPI artifact workflow.
 Shared RPI policy lives in the imported AGENTS.md; path-mapped rule
 bodies load from `.claude/rules/`.
